@@ -21,6 +21,8 @@ body {
 }
 
 article {
+    position: relative;
+
     height: 410px;
     width: 260px;    
     /*Esquienas redondeadas menos la superior izquierda*/
@@ -40,13 +42,24 @@ article {
 
 img {
     /*Ajustamos manualmente la altura de la imagen a la mitad del tamaño del contenedor padre*/
-    height: 180px;
+    height: 240px;
+    position: relative;
+    bottom: 48px;
+    left: 24px;
+}
+
+img:hover{
+    height: 260px;
+    position: relative;
+    bottom: 68px;
+    left: 24px;
 
 }
 
 .imagen {
     /*Al contenedor de la imagen le indicamos que alinee su texto al centro=> img es una etiqueta en línea, entonces se comporta como texto*/
     text-align: center;
+    height: 180px;
 
 }
 
@@ -69,6 +82,10 @@ img {
     
     background-color: var(--verde-claro);
     color: var(--verde-oscuro);
+
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
 }
 
 .comprar{
@@ -92,3 +109,63 @@ img {
     font-size: 0.8em;
 
 }
+
+
+.cajasoporte{
+    box-sizing: content-box;
+    width: 1.3rem;
+    height: 1.3rem;
+    padding: 1rem;
+    background-color: rgba(95, 158, 160, 0.5);
+    border-radius: 100%;
+    font-weight: bold;
+    font-size: 1.3rem;
+    color: white;
+
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+}
+
+.cajasoporte:hover{
+    background-color: rgba(95, 158, 160, 1);
+}
+
+
+
+nav ul{
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+}
+
+nav ul li a{
+    display: inline-block;
+    padding: 0.5rem 2rem;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+
+    color: white;
+    background-color: var(--verde-claro);
+
+}
+
+nav ul li{
+    display: inline-block;
+}
+
+nav{
+    background-color: black;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    box-shadow: 0.25rem 0 0.5rem #333;
+}
+
+
+
